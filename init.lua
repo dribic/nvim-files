@@ -1006,10 +1006,10 @@ do
 
     -- Section for specific language non-default options
     languages = {
-      zig = { -- Added forked repo, that has been updated to 0.16.0
+      zig = { -- Added forked repo, that has been updated to 0.17.1
         install_info = {
-          url = 'https://github.com/aneryu/tree-sitter-zig',
-          revision = 'e08bc56240cd29fb102b8024a01c4e9072c92960',
+          url = 'https://github.com/dribic/tree-sitter-zig',
+          revision = '5c094894b9cb7621c3cfef5be0bc218b3b2ae970',
           use_repo_queries = true,
         },
       },
