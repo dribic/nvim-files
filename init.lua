@@ -1009,7 +1009,7 @@ do
       zig = { -- Added forked repo, that has been updated to 0.17.1
         install_info = {
           url = 'https://github.com/dribic/tree-sitter-zig',
-          revision = '5c094894b9cb7621c3cfef5be0bc218b3b2ae970',
+          revision = '6cf5c45cdfeaf7cb2691fb35927b4794380ae1f6',
           use_repo_queries = true,
         },
       },
